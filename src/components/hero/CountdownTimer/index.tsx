@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, motion, MotionStyle } from "framer-motion";
 
 type FlipCountdownProps = {
   targetTime: number;
@@ -43,7 +43,7 @@ export const FlipCountdown: React.FC<FlipCountdownProps> = ({ targetTime }) => {
   const timeString = formatTime(timeLeft);
 
   // Active text style - bright and sharp
-  const activeTextStyle: React.CSSProperties = {
+  const activeTextStyle: MotionStyle = {
     color: "transparent",
     WebkitTextStroke: "2px rgba(255, 255, 255, 0.9)",
     fontFamily: "var(--font-hubot-sans), 'Hubot Sans', system-ui, sans-serif",

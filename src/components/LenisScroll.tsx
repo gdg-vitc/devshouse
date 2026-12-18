@@ -6,7 +6,7 @@ import Lenis from 'lenis';
 // Add TypeScript declaration for the global window object
 declare global {
   interface Window {
-    lenis?: Lenis;
+    _lenis?: Lenis
   }
 }
 
@@ -42,12 +42,12 @@ export default function LenisScroll() {
     });
 
     // Expose lenis globally for utilities like scroll-to-top button
-    window.lenis = lenis;
+    window._lenis = lenis;
 
     // Cleanup on unmount
     return () => {
       lenis.destroy();
-      window.lenis = undefined;
+      window._lenis = undefined;
     };
   }, []);
 

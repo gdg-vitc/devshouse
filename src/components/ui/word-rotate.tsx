@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, motion, MotionStyle } from "framer-motion";
 import { Syne } from "next/font/google";
 
 const syne = Syne({
@@ -49,7 +49,7 @@ const CountdownTimer: React.FC<CountdownTimerProps> = ({ targetTime }) => {
   // --- STYLING ---
   
   // 1. Center Text: Brighter, sharper outline
-  const mainTextStyle: React.CSSProperties = {
+  const mainTextStyle: MotionStyle = {
     color: "transparent",
     WebkitTextStroke: "1px rgba(255, 255, 255, 0.8)", // Bright and sharp
   };
