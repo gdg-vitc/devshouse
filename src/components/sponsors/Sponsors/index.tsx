@@ -37,10 +37,11 @@ export default function Sponsor() {
 
         <div className="flex flex-col md:flex-row justify-center mt-2 md:mt-4 space-y-6 md:space-x-8 md:space-y-0">
           <SponserButton
-            link="https://devshouse26.devfolio.co/overview"
+            link="https://devshouse27.devfolio.co/"
             icon={devfolio}
             company=""
             glow="purple"
+            alt="DEVFOLIO LOGO"
           />
           {/*<SponserButton
             link="https://idealtechlabs.com/"
@@ -104,6 +105,7 @@ interface ButtonProps {
   glow?: "purple" | "red" | "green" | "yellow" | "orange";
   link?: string;
   black?: boolean;
+  alt?: string;
 }
 
 function SponserButton({
@@ -112,6 +114,7 @@ function SponserButton({
   company,
   glow = "purple",
   black = false,
+  alt = "Sponsor logo",
 }: ButtonProps) {
   const glowColor =
     glow === "red"
@@ -177,7 +180,7 @@ function SponserButton({
           >
             <Image
               src={icon}
-              alt="Sponsor logo"
+              alt={alt}
               className="object-contain w-full h-full"
             />
           </div>

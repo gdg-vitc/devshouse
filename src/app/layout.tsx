@@ -96,7 +96,10 @@ export default function RootLayout({
         <Toaster />
         <SpeedInsights />
 
-        <script defer async src="https://apply.devfolio.co/v2/sdk.js"></script>
+        <Script
+          src="https://apply.devfolio.co/v2/sdk.js"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );
