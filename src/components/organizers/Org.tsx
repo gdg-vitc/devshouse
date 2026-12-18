@@ -3,8 +3,6 @@ import OrgCategory from "./OrgCategory";
 import OrgCard from "./OrgCard/OrgCard";
 import {
   leadOrganisers,
-  techOrganisers,
-  organisers,
   facultyCoordinator,
 } from "@/data/Organizers";
 
@@ -19,13 +17,13 @@ export default function Org() {
         gridCols="grid-cols-1 md:grid-cols-3"
       />
 
-      <OrgCategory
+      {/*<OrgCategory
         title="Tech Organisers"
         organizers={techOrganisers}
         gridCols="grid-cols-1 md:grid-cols-2 lg:grid-cols-4"
-      />
+      />*/}
 
-      <div className="w-full mb-16">
+      {/*<div className="w-full mb-16">
         <h2 className="text-2xl md:text-3xl font-bold text-white text-center mb-12">
           Co-Organisers
         </h2>
@@ -49,7 +47,7 @@ export default function Org() {
             />
           ))}
         </div>
-      </div>
+      </div>*/}
 
       {/* Faculty Coordinator */}
       <div className="w-full mb-16">

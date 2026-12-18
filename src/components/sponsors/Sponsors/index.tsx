@@ -42,12 +42,12 @@ export default function Sponsor() {
             company=""
             glow="purple"
           />
-          <SponserButton
+          {/*<SponserButton
             link="https://idealtechlabs.com/"
             icon={itl}
             company=""
             glow="purple"
-          />
+          />*/}
         </div>
       </div>
 
@@ -67,7 +67,7 @@ export default function Sponsor() {
         </div>
       </div>
 
-      <div className="flex flex-col items-center w-full mt-[2vh]">
+      {/*<div className="flex flex-col items-center w-full mt-[2vh]">
         <h2 className="text-[9vh] md:text-[12vh] lg:text-[16vh] font-bold bg-gradient-to-b from-[#F9C74F] to-[#C77D00] text-transparent bg-clip-text mb-4 md:mb-6 lg:mb-8">
           Topaz
         </h2>
@@ -93,7 +93,7 @@ export default function Sponsor() {
             glow="red"
           />
         </div>
-      </div>
+      </div>*/}
     </div>
   );
 }

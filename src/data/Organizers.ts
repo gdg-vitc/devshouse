@@ -1,9 +1,9 @@
 export const leadOrganisers = [
-  {
-    name: "Meenakshi V Nair",
-    image: "/organizers/meenakshi_nair.jpeg",
-    linkedin: "https://www.linkedin.com/in/meenakshi-v-nair-909066253",
-  },
+  // {
+  //   name: "Meenakshi V Nair",
+  //   image: "/organizers/meenakshi_nair.jpeg",
+  //   linkedin: "https://www.linkedin.com/in/meenakshi-v-nair-909066253",
+  // },
   {
     name: "Anay Patil",
     image: "/organizers/anay_patil.jpg",
@@ -13,6 +13,11 @@ export const leadOrganisers = [
     name: "Ishita",
     image: "/organizers/ishita_chauhan.jpeg",
     linkedin: "https://www.linkedin.com/in/ishita-chauhan-176473320/",
+  },
+  {
+    name: "Sagnik Sen",
+    image: "/organizers/sagnik.jpeg",
+    linkedin: "https://www.linkedin.com/in/sagnik-sen-71b848193/",
   },
 ];
 

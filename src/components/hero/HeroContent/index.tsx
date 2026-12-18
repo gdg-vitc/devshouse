@@ -97,7 +97,7 @@ const HeroContent: React.FC<Props> = () => {
         </div>
         <div className="flex justify-center items-center text-white w-full px-0 text-center mt-8 sm:mt-12">
           <span className="font-hubot-sans text-[20px] sm:text-[28px] md:text-[35px] lg:text-[45px] xl:text-[55px]">
-            REGISTERATIONS ARE CLOSED
+            REGISTRATIONS ARE NOT OPEN YET
           </span>
         </div>
       </div>
