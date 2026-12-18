@@ -1,0 +1,13 @@
+<svg width="374" height="373" viewBox="0 0 374 373" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g opacity="0.5">
+<mask id="mask0_1_665" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="91" y="-108" width="390" height="389">
+<path d="M203.529 -50.9619L98.0039 54.5633L134.463 189.948M182.579 238.065L317.964 274.523L423.489 168.998M435.848 115.396L397.929 -25.4023L311.282 -48.7346L257.131 -63.3209" stroke="#BDE6E0" stroke-width="12.3564" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M254.984 158.785L287.916 167.095L337.161 117.85L328.851 84.9176L320.541 51.9851L287.609 43.6751L254.676 35.3652L205.431 84.6103L213.741 117.543L222.051 150.475L254.984 158.785Z" fill="#555555" stroke="#BDE6E0" stroke-width="12.3564" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M222.054 150.475L172.809 199.72M251.162 38.8822L231.186 -37.3741M333.647 121.367L409.903 141.343" stroke="#BDE6E0" stroke-width="12.3564" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M172.807 199.717C161.418 188.329 142.737 188.545 131.081 200.201C119.425 211.857 119.208 230.539 130.597 241.928C141.986 253.316 160.667 253.1 172.323 241.444C183.979 229.788 184.196 211.106 172.807 199.717Z" fill="#555555" stroke="#BDE6E0" stroke-width="12.3564" stroke-linecap="round" stroke-linejoin="round"/>
+</mask>
+<g mask="url(#mask0_1_665)">
+<path d="M173.715 105.095L275.168 3.64202L368.881 97.3544L267.427 198.808L173.715 105.095Z" fill="#4F4F4F" stroke="#5E5E5E" stroke-width="334.076"/>
+</g>
+</g>
+</svg>
