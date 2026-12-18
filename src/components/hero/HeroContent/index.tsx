@@ -95,10 +95,13 @@ const HeroContent: React.FC<Props> = () => {
         <div className="flex justify-center items-center text-white w-full md:max-w-[1075px] px-0 text-center mt-8 sm:mt-12 mb-4">
           <FlipCountdown targetTime={targetDate} />
         </div>
-        <div className="flex justify-center items-center text-white w-full px-0 text-center mt-8 sm:mt-12">
-          <span className="font-hubot-sans text-[20px] sm:text-[28px] md:text-[35px] lg:text-[45px] xl:text-[55px]">
-            REGISTRATIONS ARE NOT OPEN YET
-          </span>
+        <div className="flex justify-center items-center w-full mt-8 sm:mt-12">
+          <div
+            className="apply-button"
+            data-hackathon-slug="devshouse27"
+            data-button-theme="light"
+            style={{ height: "44px", width: "312px" }}
+          />
         </div>
       </div>
     </>
