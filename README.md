@@ -1,4 +1,4 @@
-# Devshouse-26 Marketing Site Contribution Guidelines
+# Devshouse-27 Marketing Site Contribution Guidelines
 
 Welcome to the Devshouse-26 marketing website repo! This document provides a comprehensive guide for all team members on how to contribute to the project using GitHub. Follow these steps carefully to maintain code quality and avoid merge conflicts
 
