@@ -96,7 +96,7 @@ const HeroContent: React.FC<Props> = () => {
           <FlipCountdown targetTime={targetDate} />
         </div>
         <div className="flex justify-center items-center w-full mt-8 sm:mt-12">
-          <a
+          {/*<a
             href="https://devshouse27.devfolio.co/"
             target="_blank"
             rel="noopener noreferrer"
@@ -120,7 +120,14 @@ const HeroContent: React.FC<Props> = () => {
               />
             </svg>
             Apply with Devfolio
-          </a>
+          </a>*/}
+
+<div 
+	className="apply-button" 
+	data-hackathon-slug="devshouse27" 
+	data-button-theme="dark"
+	style="height: 44px; width: 312px"
+></div>
         </div>
       </div>
     </>
