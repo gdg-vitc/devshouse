@@ -126,7 +126,7 @@ const HeroContent: React.FC<Props> = () => {
 	className="apply-button" 
 	data-hackathon-slug="devshouse27" 
 	data-button-theme="dark"
-	style="height: 44px; width: 312px"
+	style={{ height: "44px", width: "312px"}}
 ></div>
         </div>
       </div>
